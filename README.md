@@ -1,8 +1,8 @@
 # Your Alarm Clock Writes Your Excuse Note
 
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-6c5ce7)](https://make.fun/c/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
-[![alarm clock excuse](https://img.shields.io/badge/alarm%20clock-excuse%20note-f39c12)](https://make.fun/c/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
-[![pairwise judged](https://img.shields.io/badge/judged-pairwise-00b894)](https://make.fun/c/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
+[![make.fun · u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/Fawulana/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85-entry/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/Fawulana/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85-entry/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
 
 A tiny deterministic Python program that writes one excuse note, in the
 alarm clock's own voice, to `/output/entry.txt`.
